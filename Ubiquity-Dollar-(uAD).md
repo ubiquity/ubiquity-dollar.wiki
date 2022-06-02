@@ -1,0 +1,1 @@
+Our pilot DeFi primitive: a partially collateralized algorithmic stablecoin.
