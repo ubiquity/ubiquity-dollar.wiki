@@ -1,0 +1,1 @@
+Without stability we have nothing &copy; Ubiquity DAO 2022
