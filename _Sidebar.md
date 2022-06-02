@@ -1,1 +1,1 @@
-Our pilot DeFi primitive: a partially collateralized algorithmic stablecoin.
+Without stability we have nothing © Ubiquity DAO 2022
