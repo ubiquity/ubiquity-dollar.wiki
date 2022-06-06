@@ -4,7 +4,8 @@ Below you will find a brief descriptive overview for each of the primary smart c
 
 ## Proxy Yield Aggregator Beta
 
-**[[[github](https://github.com/ubiquity/uad-contracts/blob/main/contracts/YieldProxy.sol)](https://github.com/ubiquity/uad-contracts/blob/main/contracts/YieldProxy.sol)] [[[etherscan](https://etherscan.io/address/0x580f30316562448f4642bd33fb44f2ca1bc0cc1e)](https://etherscan.io/address/0x580f30316562448f4642bd33fb44f2ca1bc0cc1e)]**
+[Github](https://github.com/ubiquity/uad-contracts/blob/main/contracts/YieldProxy.sol)
+[Etherscan](https://etherscan.io/address/0x580f30316562448f4642bd33fb44f2ca1bc0cc1e)
 
 Our initial deployment of the [[Proxy Yield Aggregator](https://www.notion.so/Introducing-the-Ubiquity-Proxy-Yield-Aggregator-9fd7b76de1cb4b3c9244b4188adc57ca)](https://www.notion.so/Introducing-the-Ubiquity-Proxy-Yield-Aggregator-9fd7b76de1cb4b3c9244b4188adc57ca), which does not understand the concept of the global system debt clock (the current rate of depreciation for uAR tokens) and does not tokenize the user's position upon deposit.
 
