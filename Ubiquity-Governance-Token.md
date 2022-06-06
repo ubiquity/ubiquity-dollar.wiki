@@ -14,7 +14,9 @@ UBQ is a perpetually inflationary ERC20 token that may be minted by all products
 
 The UBQ token has no predefined mint schedule but is rather released when circumstances require it (some such cases will be shown in this document for uAD.) To avoid hyperinflation of the UBQ token, each individual product in the Ubiquity system that is allowed to mint governance tokens will be subject to a product-wide penalty depending on the total amount of UBQ tokens minted by the protocol. This penalty is defined by the following curve:
 
-![UBQ Token Emissions Curve](![UBQ Token Emissions Curve](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e66f6672-a147-462b-887a-c14e7c243edc/chart_(7).png))
+
+![chart_(7)](https://user-images.githubusercontent.com/99516437/172098248-e7712516-9a68-4567-9b2a-db41dc97d677.png)
+
 
 UBQ tokens emissions curve
 
