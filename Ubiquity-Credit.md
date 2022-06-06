@@ -1,11 +1,11 @@
-In a debt cycle, the uAD protocol shall issue 'perpetual, depreciating premium' credits that we call Ubiquity Credits (uCR)
+In a debt cycle, the uAD protocol shall issue 'perpetual, depreciating premium' credits that we call Ubiquity Credits (uCR). When the TWAP for uAD is below $1, a participant can burn uAD tokens in exchange for Ubiquity Credit, which functions as debt that can be redeemed when the uAD TWAP goes back above $1. uAR can be exchanged 1:1 for uAD tokens in an upcoming inflation cycle (price of uAD above 1.00)
 
-- uCR shall be issued at a premium that depreciates over time in the course of the debt cycle. For example, the credits may be issued at a 30% premium at the very beginning of the debt cycle, and this premium shall depreciate over the course of the debt cycle.
-- These credits are 'perpetual' since they never expire like uCR NFT coupons. However, the credit to uAD redemption ratio shall become lower over time, unlike uCR NFTs, which can be redeemed for uAD at a guaranteed ratio of 1:1, as long as they are unexpired.
+uCR shall be issued at a premium that depreciates over time in the course of the debt cycle. For example, the credits may be issued at a 30% premium at the very beginning of the debt cycle, and this premium shall depreciate over the course of the debt cycle.
+These credits are 'perpetual' since they never expire like uCR NFT coupons. However, the credit to uAD redemption ratio shall become lower over time, unlike uCR NFTs, which can be redeemed for uAD at a guaranteed ratio of 1:1, as long as they are unexpired.
 
 The purpose of these credits is to incentivize the purchase of debt right from the beginning of the debt cycle when the premium for uCR NFT isn't high enough for uAD holders to make a substantial profit.
 
-This may especially be handy when the price of uAD attains substantial stability around the $1 peg, and the possible arbitrage return on buying uCR NFTs at a low premium decreases.
+This may be especially handy when the price of uAD attains substantial stability around the $1 peg, and the possible arbitrage return on buying uCR NFTs at a low premium decreases.
 
 This is an extension of the [[base debt redemption mechanics](https://www.notion.so/uCR-NFT-Token-29bacd0597bf4a628076e8ec92ba74d4)](https://www.notion.so/uCR-NFT-Token-29bacd0597bf4a628076e8ec92ba74d4).
 
