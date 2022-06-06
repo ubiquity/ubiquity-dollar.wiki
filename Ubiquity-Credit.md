@@ -7,9 +7,7 @@ The purpose of these credits is to incentivize the purchase of debt right from t
 
 This may be especially handy when the price of uAD attains substantial stability around the $1 peg, and the possible arbitrage return on buying uCR NFTs at a low premium decreases.
 
-This is an extension of the [[base debt redemption mechanics](https://www.notion.so/uCR-NFT-Token-29bacd0597bf4a628076e8ec92ba74d4)](https://www.notion.so/uCR-NFT-Token-29bacd0597bf4a628076e8ec92ba74d4).
-
-[https://lh5.googleusercontent.com/8o3qeUhj2KnrQfk9SnonoCmHvzwhi5tXe79YNwVAes1-330Qp1IFNynHiH3__nicOet5dxTnIoS1m3MgrZ_A_Xue2tg5_xb-RCwxFuz3R6gxttoQV0GWbFahyxyPAAmHIYySuYpK](https://lh5.googleusercontent.com/8o3qeUhj2KnrQfk9SnonoCmHvzwhi5tXe79YNwVAes1-330Qp1IFNynHiH3__nicOet5dxTnIoS1m3MgrZ_A_Xue2tg5_xb-RCwxFuz3R6gxttoQV0GWbFahyxyPAAmHIYySuYpK)
+![](https://lh5.googleusercontent.com/8o3qeUhj2KnrQfk9SnonoCmHvzwhi5tXe79YNwVAes1-330Qp1IFNynHiH3__nicOet5dxTnIoS1m3MgrZ_A_Xue2tg5_xb-RCwxFuz3R6gxttoQV0GWbFahyxyPAAmHIYySuYpK)
 
 To ensure enough supply contraction of uAD in a debt cycle, we want what the labels and explanations in the diagram describe (1, 2, and 3). We want to place an incentive for participants
 
