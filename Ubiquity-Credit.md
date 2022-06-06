@@ -60,6 +60,7 @@ Once the balance of the uCR pool is equal to the total supply of uCR tokens -- t
 
 After minting according to the above formula, if the uAD balance of the contract exceeds the sum of the total supply of uCR and uCR NFT, then excess uAD is distributed to the Treasury, bonded uAD holders, etc.
 
+## Additional Questions
 <aside>
 ❔ What purpose do uCR tokens serve?
 
