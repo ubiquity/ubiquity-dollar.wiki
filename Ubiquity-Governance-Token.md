@@ -1,11 +1,4 @@
-# UBQ Token
-
-<aside>
-💡 Formerly known as uGOV.
-
-</aside>
-
-# Ubiquity Governance Token
+# Ubiquity Governance Token (UBQ)
 
 UBQ is a perpetually inflationary ERC20 token that may be minted by all products within the Ubiquity ecosystem with two main goals:
 
