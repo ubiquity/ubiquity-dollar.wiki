@@ -1,4 +1,4 @@
-# Overview
+> > > * # Overview
 
 We recognize that the uAD protocol cannot rely on the same set of economic incentives to restore the $1 peg of uAD in its initial volatile period and maintain the $1 peg once the price of uAD attains stability.
 
@@ -12,9 +12,8 @@ uCR NFT coupons are [[ERC-1155](https://eips.ethereum.org/EIPS/eip-1155)](https:
 
 In debt cycles (i.e., when the TWAP is below $1.00) created by an excess supply of uAD in the market, uAD holders may burn uAD tokens in exchange for uCR NFT coupons issued at a premium rate. The premium is calculated as follows:
 
-$$
-\frac{1}{(1-R)^2} - 1
-$$
+![2022-06-06 20_15_24-uCR NFT Token](https://user-images.githubusercontent.com/99516437/172269882-4ee749bb-899c-4e91-960b-917c744914ec.png)
+
 
 where *R* stands for the debt ratio *debt/supply*. Particularly, the debt ratio is -
 
