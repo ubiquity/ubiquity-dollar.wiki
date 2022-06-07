@@ -1,4 +1,4 @@
-> > > * # Overview
+ * # Overview
 
 We recognize that the uAD protocol cannot rely on the same set of economic incentives to restore the $1 peg of uAD in its initial volatile period and maintain the $1 peg once the price of uAD attains stability.
 
