@@ -12,7 +12,8 @@ uCR NFT coupons are [[ERC-1155](https://eips.ethereum.org/EIPS/eip-1155)](https:
 
 In debt cycles (i.e., when the TWAP is below $1.00) created by an excess supply of uAD in the market, uAD holders may burn uAD tokens in exchange for uCR NFT coupons issued at a premium rate. The premium is calculated as follows:
 
-![2022-06-06 20_17_33-uCR NFT Token](https://user-images.githubusercontent.com/99516437/172269969-cc6492c3-4c80-4166-a344-257fb937adb9.png)
+![2022-06-06 20_18_46-uCR NFT Token](https://user-images.githubusercontent.com/99516437/172270084-055aa158-691e-4a8b-b90b-95793fe25d66.png)
+
 
 where *R* stands for the debt ratio *debt/supply*. Particularly, the debt ratio is -
 
@@ -43,9 +44,8 @@ uCR NFT tokens are debt coupons that are redeemable for uAD when the price of uA
 
 Unlike uCR, uCR NFT is issued at a premium, determined by the formula:
 
-$$
-(1/(1-R)2) - 1
-$$
+![2022-06-06 20_19_03-uCR NFT Token](https://user-images.githubusercontent.com/99516437/172270158-c5d58d49-7605-44d8-908e-7c6a0bfe074d.png)
+
 
 Here, *R* is the debt ratio, i.e., (total debt in the system) / (total uAD supply). That means the more uCR NFT already bought by participants, the greater the premium at which the next participant is issued uCR NFT.
 
