@@ -1,5 +1,3 @@
-Overview
-
 We recognize that the uAD protocol cannot rely on the same set of economic incentives to restore the $1 peg of uAD in its initial volatile period and maintain the $1 peg once the price of uAD attains stability.
 
 For example — as the price of uAD attains substantial stability around the $1 peg, the possible arbitrage return on buying uCR NFT at a low premium decreases. This may make buying uCR NFT in periods of high stability unenticing, which may harm the stability of uAD.
