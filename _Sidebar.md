@@ -15,7 +15,7 @@
 * [Ubiquity Dollar Collateralization](https://dao.ubq.fi/dollar-collateralization)
 
 ## Modules
-
+* [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
 ## Degen Docs
 
 
