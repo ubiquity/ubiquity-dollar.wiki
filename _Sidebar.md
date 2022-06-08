@@ -18,8 +18,5 @@
 * [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
 * [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Treasury-Module)
 ## Degen Docs
-
-
-
-
+* [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Degen-Docs)
 
