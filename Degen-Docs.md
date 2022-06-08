@@ -1,9 +1,5 @@
 ## Read below to learn how to make money off this
 
-<aside>
-⚠️ These will be finished after protocol launch.
-
-</aside>
 
 In case the technical docs are too dense, start here.
 
@@ -13,9 +9,9 @@ It is specifically an **algorithmic** stablecoin. This means there are little as
 
 The price is able to stay at $1 because of money **demand**, **confidence** in the protocol, and the **stability mechanisms** the protocol uses to retain its price stability.
 
-When the price goes above 1$, new uAD is printed and given out as rewards, driving the price gently back to 1$. 
+* When the price goes above 1$, new uAD is printed and given out as rewards, driving the price gently back to 1$. 
 
-When the price goes below 1$, users are incentivized to take out coupons for future rewards in exchange for uAD, driving the price back up.
+* When the price goes below 1$, users are incentivized to take out coupons for future rewards in exchange for uAD, driving the price back up.
 
 By staking assets into our bonding contract, you will also be rewarded for providing additional collateral and liquidity to the protocol. Arbitrage traders that keep the price at $1 (on Curve) are also provided with rewards.
 
@@ -28,8 +24,8 @@ Please be patient with us, and we'll be patient with you 😉. If you have any q
 
 # You get paid to move the price closer to $1.00
 
-Sell when above $1.00
+* Sell when above $1.00
 
-Buy when below $1.00
+* Buy when below $1.00
 
-LP at $1.00
+* LP at $1.00
