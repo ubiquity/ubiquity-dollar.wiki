@@ -21,7 +21,8 @@ Where:
 
 The staking duration multiplier is defined by the following curve, with the minimum staking duration being 1 week and the maximum 208 weeks.
 
-![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/35f8e045-a7fb-4d3a-a1c2-e8f08cfe217c/chart_(4).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/35f8e045-a7fb-4d3a-a1c2-e8f08cfe217c/chart_(4).png)
+![chart_(4)](https://user-images.githubusercontent.com/99516437/172534799-56b5d3b3-90b6-47a6-b19c-656e2a6a8fc6.png)
+
 
 The process for suggesting and implementing a proposal will closely follow UniSwap’s governance process, with tweaked parameters and an additional **Tender** step.
 
