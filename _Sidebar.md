@@ -20,4 +20,3 @@
 ## Degen Docs
 * [How to Take Advantage](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Degen-Docs)
 
-[Test](https://github.com/ubiquity/ubiquity-dollar-development/wiki/test)
