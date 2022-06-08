@@ -3,6 +3,9 @@
 * [Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
 
 ## MVP
+* Bonding
+* Lootbox
+* Proxy Yield Aggregator
 
 ## Tokenomics
 * [Ubiquity Dollar](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
