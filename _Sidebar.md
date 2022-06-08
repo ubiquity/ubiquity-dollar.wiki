@@ -6,3 +6,6 @@
 * [Ubiquity Credit](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
 * [Ubiquity Governance Token](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
 * [Ubiquity Credit NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
+
+## Tokenomics
+* [Ubiquity Dollar Collateralization](https://dao.ubq.fi/dollar-collateralization)
