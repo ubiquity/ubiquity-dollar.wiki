@@ -1,22 +1,18 @@
-### Ubiquity
+## Learn Ubiquity
 
-* [Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
+* [Protocol Overview](https://dao.ubq.fi/overview)
+* [Our Team]
+* [Roadmap]
 
-## MVP
-* Bonding
-* Lootbox
-* Proxy Yield Aggregator
+## Ecosystem
+* [Tokenomics](https://dao.ubq.fi/tokenomics)
+* [Dollar Collateralization](https://dao.ubq.fi/dollar-collateralization)
+* [Token List](https://dao.ubq.fi/token-list)
 
-## Tokenomics
-* [Ubiquity Dollar](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
-* [Ubiquity Credit](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
-* [Ubiquity Governance Token](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
-* [Ubiquity Credit NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
-* [Ubiquity Dollar Collateralization](https://dao.ubq.fi/dollar-collateralization)
+## [Governance](https://dao.ubq.fi/governance-module)
 
-## Modules
-* [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
-* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Treasury-Module)
-## Degen Docs
-* [How to Take Advantage](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Degen-Docs)
+## [Smart Contracts](https://dao.ubq.fi/smart-contracts)
+
+## Resources
+* [Degen Docs](https://dao.ubq.fi/degen-docs)
 
