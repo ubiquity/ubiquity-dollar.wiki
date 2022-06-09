@@ -9,9 +9,11 @@
 * [Dollar Collateralization](https://dao.ubq.fi/dollar-collateralization)
 * [Token List](https://dao.ubq.fi/token-list)
 
-## [Governance](https://dao.ubq.fi/governance-module)
+## Governance
+* [Governance](https://dao.ubq.fi/governance-module)
 
-## [Smart Contracts](https://dao.ubq.fi/smart-contracts)
+## Smart Contracts
+* [Smart Contracts](https://dao.ubq.fi/smart-contracts)
 
 ## Resources
 * [Degen Docs](https://dao.ubq.fi/degen-docs)
