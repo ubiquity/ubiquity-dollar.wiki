@@ -1,7 +1,7 @@
 ## Learn Ubiquity
 
 * [Protocol Overview](https://dao.ubq.fi/overview)
-* [Our Team]
+* [Our Team](https://dao.ubq.fi/team)
 * [Roadmap]
 
 ## Ecosystem
