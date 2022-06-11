@@ -25,9 +25,7 @@ In a debt cycle, a participant can burn uAD tokens in exchange for uCR i.e. ‘a
 
 uCR tokens are minted to the participant burning **x** amount of uAD according to the formula:
 
-$$
-x \times (\frac{Blockheight_{debt}}{Blockheight_{burn}})^p
-$$
+![2022-06-11 00_45_41-uCR Token](https://user-images.githubusercontent.com/99516437/173172938-9f1f258a-2ecc-4544-8be5-de0cf96ab781.png)
 
 Here, *p* is a constant greater than or equal to 1, `Blockheight_debt` is the block height at the beginning of the debt cycle, and `Blockheight_burn` is the block height at the time of the participant burning uAD.
 
@@ -44,10 +42,8 @@ The contract keeps track of a uCR pool, and a uCR NFT pool. The sum of uAD in ea
 
 The debt contract has a single mint function that mints uAD to itself, i.e., the debt contract. uAD is minted according to the formula
 
-$$
-(TWAP - 1) *U_{T} - U_{M}
+![2022-06-11 00_46_32-uCR Token](https://user-images.githubusercontent.com/99516437/173172989-a82a9171-cfda-44b9-91d3-da50d1538b12.png)
 
-$$
 
 Where:
 
