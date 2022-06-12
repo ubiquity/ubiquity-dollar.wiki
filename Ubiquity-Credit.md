@@ -86,7 +86,7 @@ A participant can instead redeem their uCR tokens without having to compete with
 A user can choose to do this if they wish. However, they must consider that the mint function prioritizes the uCR pool over the uCR NFT pool and that redeeming uCR NFT is a highly competitive bot-dominated activity. In all, they must evaluate the expiry risk of their uCR NFT.
 
 <aside>
-❔ Why does the mint function prioritize uAR pool over uDEBT pool?
+❔ Why does the mint function prioritize uAR pool over the uCR NFT pool?
 
 </aside>
 
