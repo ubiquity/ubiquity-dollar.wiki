@@ -1,4 +1,4 @@
-### ## Dollar Collateralization
+### Dollar Collateralization
 To prevent project failure and further stabilize the token, Ubiquity will be implementing a collateral system, where the total uAD circulation will be capped as a function of dollar pegged stables which the project holds in its treasury.
 Under the early days of the project, this ratio will be set to 1:20. In other words, 20 uAD can be circulating for each 1 3CRV which the reserve holds. This ratio will be adjustable via governance.
 The above essentially means that new uAD will not be minted unless the reserve ratio allows for this. 
