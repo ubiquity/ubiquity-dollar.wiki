@@ -17,7 +17,7 @@
 * [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
 
 ## Smart Contracts
-* [[Smart Contracts](https://dao.ubq.fi/smart-contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Smart-Contracts))
+* [Smart Contracts](https://dao.ubq.fi/smart-contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Smart-Contracts))
 
 ## Resources
 * [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Degen-Docs)
