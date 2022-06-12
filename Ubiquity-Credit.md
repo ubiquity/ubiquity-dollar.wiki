@@ -79,7 +79,7 @@ Acquiring uCR NFTs and then redeeming them in a first-come-first-serve manner is
 A participant can instead redeem their uCR tokens without having to compete with anyone, as long as the balance of the debt contract has enough uAD to transfer to the participant in exchange for burning uCR tokens. There is an absence of competition when redeeming uCR for uAD because the mint function of the contract prioritizes the uAR pool. Before uCR NFT can even be redeemed, the contract makes sure the uCR pool is at par with the total supply of uCR tokens.
 
 <aside>
-❔ Why exchange uAD for uCR if (***x amount of uAD***) yields at most (***x amount of uCR***) tokens? Why not wait to acquire uCR NFT with a premium?
+❔ Why exchange uAD for uCR if x amount of uAD yields at most x amount of uCR tokens? Why not wait to acquire uCR NFT with a premium?
 
 </aside>
 
