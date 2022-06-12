@@ -1,6 +1,6 @@
 ## Learn Ubiquity
 
-* [Protocol Overview](https://dao.ubq.fi/overview)
+* [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
 * [Our Team](https://dao.ubq.fi/team)
 * [Roadmap](https://dao.ubq.fi/roadmap)
 
@@ -8,17 +8,17 @@
 * [Tokenomics](https://dao.ubq.fi/tokenomics)
 * [Dollar Collateralization](https://dao.ubq.fi/dollar-collateralization)
 * [Token List](https://dao.ubq.fi/token-list)
-    * [uAD](https://dao.ubq.fi/uad-token)
-    * [uBQ](https://dao.ubq.fi/ubq-token)
-    * [uCR NFT](https://dao.ubq.fi/ucr-nft-token)
-    * [uCR](https://dao.ubq.fi/ucr-token)
+    * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Ubiquity-Dollar)
+    * [uBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
+    * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
+    * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
 
 ## Governance
-* [Governance](https://dao.ubq.fi/governance-module)
+* [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
 
 ## Smart Contracts
-* [Smart Contracts](https://dao.ubq.fi/smart-contracts)
+* [[Smart Contracts](https://dao.ubq.fi/smart-contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Smart-Contracts))
 
 ## Resources
-* [Degen Docs](https://dao.ubq.fi/degen-docs)
+* [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Degen-Docs)
 
