@@ -1,3 +1,6 @@
+![F648EA2B-4EEF-4EE9-B5B3-9EC5B453AD43](https://user-images.githubusercontent.com/99516437/173277951-42f518d1-321c-472b-a533-47d516545190.png)
+
+
 ### Ubiquity Dollar Protocol Overview
 
 
