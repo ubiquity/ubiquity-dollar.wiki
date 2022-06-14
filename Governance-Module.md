@@ -1,5 +1,3 @@
-# **Governance Module**
-
 Each project deployed in the Ubiquity ecosystem will have three distinct phases. Durations are case-by-case, but we anticipate one month, three months, and then perpetual for the following phases, respectively:
 
 - **Rapid prototyping period** - the very beginning of each product. During this phase, the Ubiquity team will have full access to deploy changes and hotfixes to the product as needed. Furthermore, the core development team will have mint access to [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit) tokens to finance these changes. These tokens are redeemable for dollars only when uAD price is above 1.00, serving as a proxy for ecosystem health. The team will only be able to realize their compensation when the ecosystem is functional.
