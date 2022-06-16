@@ -12,6 +12,7 @@
     * [uBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
     * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
     * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
+* [Ubiquisticks](https://www.notion.so/Introducing-the-UbiquiStick-NFT-Draft-740d65b2ae6c4a519246c27f2cc81408)
 
 ## Governance
 * [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
