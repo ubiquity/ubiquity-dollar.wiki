@@ -1,6 +1,7 @@
 ## Learn Ubiquity
 
 * [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
+* [Value Proposition]
 * [Our Team](https://dao.ubq.fi/team)
 * [Roadmap](https://dao.ubq.fi/roadmap)
 
