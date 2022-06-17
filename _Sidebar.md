@@ -12,7 +12,10 @@
     * [uBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
     * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
     * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
-* [Ubiquisticks](https://www.notion.so/Introducing-the-UbiquiStick-NFT-Draft-740d65b2ae6c4a519246c27f2cc81408)
+* [NFTs]
+    * [Ubiquisticks](https://www.notion.so/Introducing-the-UbiquiStick-NFT-Draft-740d65b2ae6c4a519246c27f2cc81408)
+    * [POAPs](https://dao.ubq.fi/how-to-poap)
+* [Farming](https://dao.ubq.fi/how-to-start-farming-ubq)
 
 ## Governance
 * [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
