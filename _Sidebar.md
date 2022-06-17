@@ -3,7 +3,7 @@
 * [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
 * [Our Team](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Our-Team)
 * [Our Partners](https://github.com/ubiquity/ubiquity-dollar-development/wiki/02.-Our-Partners)
-* [Roadmap](https://dao.ubq.fi/roadmap)
+* [Roadmap](https://github.com/ubiquity/ubiquity-dollar-development/wiki/04.-Roadmap)
 
 ## Ecosystem
 * [Tokenomics](https://dao.ubq.fi/tokenomics)
