@@ -1,5 +1,9 @@
 # Ubiquity Governance Token (UBQ)
 
+## What is UBQ?
+
+Ubiquity Governance (UBQ) represents the voting powers of community members to help shape the DAO's future. UBQ had an initial supply of zero and is generated as users interact with the DAO's products. 
+
 UBQ is a perpetually inflationary ERC20 token that may be minted by all products within the Ubiquity ecosystem with two main goals:
 
 - To drive adoption
