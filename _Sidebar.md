@@ -2,7 +2,7 @@
 
 * [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.Overview)
 * [Our Team](https://dao.ubq.fi/team)
-* [Our Partners]
+* [Our Partners](https://github.com/ubiquity/ubiquity-dollar-development/wiki/02.-Our-Partners)
 * [Roadmap](https://dao.ubq.fi/roadmap)
 
 ## Ecosystem
