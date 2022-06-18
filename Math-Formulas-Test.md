@@ -1,12 +1,12 @@
 # Math Formulas Test
 
-Delete me when this works
+Check this page sporadically to see when GitHub releases support for latex style math formula rendering. Delete me when this works
 
 ---
 
-```math
-a^2+b^2=c^2
-```
+
+$$a^2+b^2=c^2$$
+
 
 This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
