@@ -8,7 +8,7 @@
 
 ## Ecosystem
 * [Tokenomics](https://github.com/ubiquity/ubiquity-dollar-development/wiki/04.-Tokenomics)
-    * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Dollar-Collaterization)
+    * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/05.-Dollar-Collaterization)
     * [Token List](https://dao.ubq.fi/token-list)
         * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/09.-uAD)
         * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
@@ -26,7 +26,7 @@
 * [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
 
 ## Smart Contracts
-* [Smart Contracts](https://dao.ubq.fi/smart-contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Smart-Contracts))
+* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Smart-Contracts)
 
 ## Resources
 * [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Degen-Docs)
