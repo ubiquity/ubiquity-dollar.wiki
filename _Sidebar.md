@@ -4,17 +4,19 @@
 * [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.-Protocol-Overview)
 * [Our Team](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Our-Team)
 * [Our Partners](https://github.com/ubiquity/ubiquity-dollar-development/wiki/02.-Our-Partners)
-* [Roadmap](https://github.com/ubiquity/ubiquity-dollar-development/wiki/04.-Roadmap)
+* [Roadmap](https://github.com/ubiquity/ubiquity-dollar-development/wiki/03.-Roadmap)
 
 ## Ecosystem
-* [Tokenomics](https://github.com/ubiquity/ubiquity-dollar-development/wiki/05.-Tokenomics)
+* [Tokenomics](https://github.com/ubiquity/ubiquity-dollar-development/wiki/04.-Tokenomics)
     * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Dollar-Collaterization)
-        * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Proxy-Yield-Aggregator)
     * [Token List](https://dao.ubq.fi/token-list)
         * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/09.-uAD)
         * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
         * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
         * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
+* [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Proxy-Yield-Aggregator)
+* [Bonding]
+* [Lootbox]
 * [NFTs]
     * [Ubiquisticks](https://www.notion.so/Introducing-the-UbiquiStick-NFT-Draft-740d65b2ae6c4a519246c27f2cc81408)
     * [POAPs](https://dao.ubq.fi/how-to-poap)
