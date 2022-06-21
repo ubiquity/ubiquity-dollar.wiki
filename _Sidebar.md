@@ -6,9 +6,9 @@
 * [Roadmap](https://github.com/ubiquity/ubiquity-dollar-development/wiki/04.-Roadmap)
 
 ## Ecosystem
-* [Tokenomics](https://dao.ubq.fi/tokenomics)
+* [Tokenomics]
 * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Dollar-Collaterization)
-    * [Proxy Yield Aggregator]
+    * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Proxy-Yield-Aggregator)
 * [Token List](https://dao.ubq.fi/token-list)
     * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Ubiquity-Dollar)
     * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
