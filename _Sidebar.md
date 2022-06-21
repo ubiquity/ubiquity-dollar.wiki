@@ -7,13 +7,13 @@
 
 ## Ecosystem
 * [Tokenomics](https://github.com/ubiquity/ubiquity-dollar-development/wiki/05.-Tokenomics)
-* [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Dollar-Collaterization)
-    * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Proxy-Yield-Aggregator)
-* [Token List](https://dao.ubq.fi/token-list)
-    * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Ubiquity-Dollar)
-    * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
-    * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
-    * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
+    * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Dollar-Collaterization)
+        * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Proxy-Yield-Aggregator)
+    * [Token List](https://dao.ubq.fi/token-list)
+        * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Ubiquity-Dollar)
+        * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
+        * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
+        * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
 * [NFTs]
     * [Ubiquisticks](https://www.notion.so/Introducing-the-UbiquiStick-NFT-Draft-740d65b2ae6c4a519246c27f2cc81408)
     * [POAPs](https://dao.ubq.fi/how-to-poap)
