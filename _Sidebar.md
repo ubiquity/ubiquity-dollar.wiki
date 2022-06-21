@@ -10,7 +10,7 @@
     * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Dollar-Collaterization)
         * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Proxy-Yield-Aggregator)
     * [Token List](https://dao.ubq.fi/token-list)
-        * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Ubiquity-Dollar)
+        * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/09.-uAD)
         * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Governance-Token)
         * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/uCR-NFT)
         * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Ubiquity-Credit)
