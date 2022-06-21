@@ -1,6 +1,6 @@
 ## Learn Ubiquity
 
-* [Home](https://github.com/ubiquity/ubiquity-dollar-development/wiki)
+* [Home](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.-Home)
 * [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/00.-Protocol-Overview)
 * [Our Team](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Our-Team)
 * [Our Partners](https://github.com/ubiquity/ubiquity-dollar-development/wiki/02.-Our-Partners)
