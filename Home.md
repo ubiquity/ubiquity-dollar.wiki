@@ -8,8 +8,8 @@ As an organization, it is committed to becoming the bank of the metaverse, while
 
 ### Our Mission
 
-1. Create the world's first sovereign, scalable and secure crypto dollar, the [Ubiquity Dollar](https://dao.ubq.fi/ubiquity-dollar). 
-2. Serve as the [stablecoin of crypto gaming](https://dao.ubq.fi/go-to-market-strategy).
+1. Create the world's first sovereign, scalable and secure crypto dollar, the Ubiquity Dollar. 
+2. Serve as the stablecoin of crypto gaming.
 3. Give back to the web3 developer ecosystem by creating open-source developer tooling.
 4. Support existing web 2.0 organizations looking to enter the web3 ecosystem.
 5. Support community driven product design and development.
