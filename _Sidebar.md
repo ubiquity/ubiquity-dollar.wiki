@@ -15,12 +15,12 @@
         * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/10.-uCR-NFT)
         * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/11.-uCR)
 * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/12.-Proxy-Yield-Aggregator)
-* [Bonding]
-* [Lootbox]
-* [NFTs]
-    * [Ubiquisticks](https://www.notion.so/Introducing-the-UbiquiStick-NFT-Draft-740d65b2ae6c4a519246c27f2cc81408)
-    * [POAPs](https://dao.ubq.fi/how-to-poap)
-* [Farming](https://dao.ubq.fi/how-to-start-farming-ubq)
+* [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
+* [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
+* [NFTs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-NFTs)
+    * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-Ubiquisticks)
+    * [POAPs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-POAPs)
+* [Farming](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Farming)
 
 ## Governance
 * [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Governance-Module)
