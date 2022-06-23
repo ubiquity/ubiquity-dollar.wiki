@@ -2,8 +2,7 @@
 
 
 ### About Ubiquity DAO
-Ubiquity DAO was created by Ethereum DeFi natives in 2021. 
-As an organization, it is committed to becoming the premier stable coin of the metaverse economy.
+Ubiquity is a Decentralized Autonomous Organization (DAO) building financial primitives on the Ethereum blockchain leveraging our flagship product, the Ubiquity Dollar (uAD). The DAO is committed to becoming a cornerstone of the metaverse economy. 
 
 
 ### Our Mission
