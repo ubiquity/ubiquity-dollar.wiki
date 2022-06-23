@@ -3,7 +3,7 @@
 
 ### About Ubiquity DAO
 Ubiquity DAO was created by Ethereum DeFi natives in 2021. 
-As an organization, it is committed to becoming the bank of the metaverse, while building open-source developer tooling and community management tools to augment the operating efficiency of DAOs.
+As an organization, it is committed to becoming the premier stable coin of the metaverse economy.
 
 
 ### Our Mission
