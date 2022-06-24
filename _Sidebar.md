@@ -21,7 +21,7 @@
     * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-Ubiquisticks)
     * [POAPs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-POAPs)
 * [Farming](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Farming)
-* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/19.-wiki/Treasury-Module)
+* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Treasury-Module)
 
 ## Governance
 * [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-Governance-Module)
