@@ -17,19 +17,16 @@
 * [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/12.-Proxy-Yield-Aggregator)
 * [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
-* [NFTs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-NFTs)
-    * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-Ubiquisticks)
-    * [POAPs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-POAPs)
-* [Farming](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Farming)
-* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Treasury-Module)
+* [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-Ubiquisticks)
+* [POAPs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-POAPs)
+* [Farming](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-Farming)
+* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Treasury-Module)
 
 ## Governance
-* [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-Governance-Module)
+* [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Governance-Module)
 
 ## Smart Contracts
-* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/21.-Smart-Contracts)
+* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-Smart-Contracts)
 
 ## Resources
-* [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/22.-Degen-Docs)
-* [How to Farm UBQ]
-
+* [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/21.-Degen-Docs)
