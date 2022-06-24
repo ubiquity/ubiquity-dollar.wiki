@@ -19,7 +19,7 @@
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
 * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-Ubiquisticks)
 * [POAPs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-POAPs)
-* [How to Start Farming](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-How-to-Start-Farming-UBQ)
+* [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-How-to-Start-Farming-UBQ)
 * [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Treasury-Module)
 
 ## Governance
