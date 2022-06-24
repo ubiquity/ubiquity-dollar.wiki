@@ -31,4 +31,5 @@
 
 ## Resources
 * [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/22.-Degen-Docs)
+* [How to Farm UBQ]
 
