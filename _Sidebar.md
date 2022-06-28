@@ -14,7 +14,7 @@
         * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/09.-UBQ)
         * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/10.-uCR-NFT)
         * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/11.-uCR)
-* [Proxy Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/12.-Proxy-Yield-Aggregator)
+* [Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/12.-Proxy-Yield-Aggregator)
 * [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
 * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-Ubiquisticks)
