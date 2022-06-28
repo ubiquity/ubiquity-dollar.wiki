@@ -1,4 +1,4 @@
-## Learn Ubiquity
+# Learn Ubiquity
 
 * [Home](https://github.com/ubiquity/ubiquity-dollar-development/wiki/Home)
 * [Protocol Overview](https://github.com/ubiquity/ubiquity-dollar-development/wiki/01.-Protocol-Overview)
@@ -21,9 +21,7 @@
 * [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-Treasury-Module)
 * [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-Governance-Module)
 
-## Smart Contracts
-* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Smart-Contracts)
-
 ## Resources
+* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Smart-Contracts)
 * [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Degen-Docs)
 * [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-How-to-Start-Farming-UBQ)
