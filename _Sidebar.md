@@ -8,9 +8,9 @@
 
 # Ecosystem
 * ## [Tokenomics](https://github.com/ubiquity/ubiquity-dollar-development/wiki/05.-Tokenomics)
-    ### * [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/06.-Dollar-Collaterization)
-    ### * [Token List](https://github.com/ubiquity/ubiquity-dollar-development/wiki/07.-Token-List)
-           * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/08.-uAD)
+    * ### [Dollar Collateralization](https://github.com/ubiquity/ubiquity-dollar-development/wiki/06.-Dollar-Collaterization)
+    * ### [Token List](https://github.com/ubiquity/ubiquity-dollar-development/wiki/07.-Token-List)
+        * [uAD](https://github.com/ubiquity/ubiquity-dollar-development/wiki/08.-uAD)
         * [UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/09.-UBQ)
         * [uCR NFT](https://github.com/ubiquity/ubiquity-dollar-development/wiki/10.-uCR-NFT)
         * [uCR](https://github.com/ubiquity/ubiquity-dollar-development/wiki/11.-uCR)
