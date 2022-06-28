@@ -18,8 +18,8 @@
 * [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
 * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-Ubiquisticks)
-* [Treasury](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Treasury-Module)
-* [Governance](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Governance-Module)
+* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Treasury-Module)
+* [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Governance-Module)
 
 ## Smart Contracts
 * [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-Smart-Contracts)
