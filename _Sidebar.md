@@ -18,12 +18,12 @@
 * [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
 * [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-Ubiquisticks)
-* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Treasury-Module)
-* [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Governance-Module)
+* [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-Treasury-Module)
+* [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-Governance-Module)
 
 ## Smart Contracts
-* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-Smart-Contracts)
+* [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Smart-Contracts)
 
 ## Resources
-* [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/21.-Degen-Docs)
-* [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-How-to-Start-Farming-UBQ)
+* [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Degen-Docs)
+* [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-How-to-Start-Farming-UBQ)
