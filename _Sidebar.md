@@ -25,3 +25,4 @@
 * [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Smart-Contracts)
 * [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Degen-Docs)
 * [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-How-to-Start-Farming-UBQ)
+* [FAQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/21.-FAQ
