@@ -17,7 +17,7 @@
 * [Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/12.-Yield-Aggregator)
 * [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
-* [Ubiquisticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-Ubiquisticks)
+* [UbiquiSticks](https://github.com/ubiquity/ubiquity-dollar-development/wiki/15.-UbiquiSticks)
 * [Treasury Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/16.-Treasury-Module)
 * [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-Governance-Module)
 
