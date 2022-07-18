@@ -3,13 +3,13 @@ Where capitalism runs rampant and cash is king...
 
 ![giphy](https://user-images.githubusercontent.com/4975670/179467773-76788f29-1050-4bf4-a44e-82add006f581.gif)
 
-Currently we are prototyping our bounty system with a sole focus on our product needs. The group chat on telegram for our developer bounties is here https://t.me/+tQyUKVfv3nNlYTU5
+Currently we are prototyping our bounty system with a sole focus on our product needs. The group chat for our developer bounties is here https://t.me/+tQyUKVfv3nNlYTU5
 
 ## Rules
 
-1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin.
-2. Fork the repository, open up a pull request, and associate it with the issue of the bounty.
-3. Keep detailed questions in the discussion under the issue. For high frequency communications needs, please use the Telegram group and communicate with the Bounty Masters. 
+1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin. This is so we don't have multiple bounty hunters working on the same issue.
+2. Fork the repository, open up a pull request, and associate it with the issue of the bounty. Frequently commit to your pull request to keep the organization up-to-date on your progress, and to ensure that all builds/tests pass.
+3. Keep detailed questions in the discussion under the issue. For higher frequency communications needs, please use the Telegram group to communicate with the Bounty Masters. 
 4. Complete the bounty within the allotted time (it is expected that your first bounty will take extra time because you may need to become familiar with the codebase)
 5. Notify the Bounty Master when the final commit has been made. Our CI/CD makes the review process fast!
 6. The Bounty Master will close the issue if your solution is satisfactory. 
