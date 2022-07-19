@@ -16,6 +16,12 @@ Currently, we are prototyping our bounty system with a sole focus on our product
 6. The Bounty Master will close the issue if your solution is satisfactory. 
 7. Post your USDC/UBQ Ethereum wallet address in the issue to receive your USDC + UBQ bounty!
 
+### Approach to dependencies 
+TBD
+
+### Approach to PR 
+TBD
+
 ## Definitions
 
 ### Bounty Master
