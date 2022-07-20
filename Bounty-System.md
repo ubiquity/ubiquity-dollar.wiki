@@ -17,10 +17,13 @@ Currently, we are prototyping our bounty system with a sole focus on our product
 7. Post your USDC/UBQ Ethereum wallet address in the issue to receive your USDC + UBQ bounty!
 
 ### Approach to dependencies 
-TBD
+- Use exactly the same versions of dependencies that are specified in the repository
+- TBD
 
 ### Approach to PR 
-TBD
+- Create PR for each bounty separately
+- Keep in mind that PR reviews take place at least 2 times a week
+- TBD
 
 ## Definitions
 
