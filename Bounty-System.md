@@ -5,6 +5,20 @@ Where capitalism runs rampant and cash is king...
 
 Currently, we are prototyping our bounty system with a sole focus on our product needs. The group chat for our developer bounties is here https://t.me/+tQyUKVfv3nNlYTU5
 
+## Hiring process
+The team appreciates:
+- High technical skills.
+- Real enthusiasm and idea generation in the areas of Ubiquity.
+- Clear and interesting communication in meetings.
+- Other team members might add what they appreciate.
+
+At the moment, we are considering such stages of hiring:
+1. Responses to forms + can be an interview 
+2. Participation in brainstorming sessions + solving paid bounties 
+3. Part-time or project involvement 
+4. Full-time is possible in a while, but not guaranteed to be offered
+
+
 ## Rules
 
 0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar-development/issues/assigned/ubiquity-bounties
