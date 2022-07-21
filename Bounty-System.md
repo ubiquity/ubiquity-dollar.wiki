@@ -4,7 +4,7 @@
 
 Currently, we are prototyping our bounty system with a sole focus on our product needs. The group chat for our developer bounties is here https://t.me/+tQyUKVfv3nNlYTU5
 
-## Rules
+# Rules
 
 0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar-development/issues/assigned/ubiquity-bounties
 1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin. When a bounty is approved, the Bounty Master writes a comment in a GitHub issue that it's assigned to a specific developer. This is so we don't have multiple bounty hunters working on the same issue.
@@ -15,68 +15,27 @@ Currently, we are prototyping our bounty system with a sole focus on our product
 6. The Bounty Master will close the issue if your solution is satisfactory.
 7. Post your USDC/UBQ Ethereum wallet address in the issue to receive your USDC + UBQ bounty!
 
-### Dependencies
-
-- Use exactly the same versions of dependencies that are specified in the repository
-- TBD
-
-### Pull Requests
+## Tips on Pull Requests
 
 - Create PR for each bounty separately
 - Keep in mind that PR reviews take place at least 2 times a week
 - TBD
 
-## Hiring process
+# Hiring
 
-### The team appreciates:
+1. Participate in the weekly brainstorming sessions on our Telegram chat. This will demonstrate your ability to communicate ideas clearly.
+2. Do a paid bounty. This will demonstrate your technical capabilities.
 
+If we work well together, we will invite you to receive a salary (part or full time) in the meantime, enjoy solving bounties! Generally we select for:
 - High technical skills.
 - Real enthusiasm and idea generation in the areas of Ubiquity.
 - Clear and interesting communication in meetings.
-- Other team members might add what they appreciate.
 
-### Hiring Steps
+# Compensation
 
-1. Responses to forms + can be an interview
-2. Participation in brainstorming sessions + solving paid bounties
-3. Part-time or project involvement
-4. Full-time is possible in a while, but not guaranteed to be offered
+## Cash (USDC)
 
-## Definitions
-
-### Bounty Master
-
-A core Ubiquity team member with the authority to set and distribute bounties.
-As of date the current bounty masters are
-
-- [pavlovcik](https://github.com/pavlovcik)
-- [sergfeldman](https://github.com/sergfeldman)
-
-### Bounty Hunter
-
-A member from the community seeking to complete the bounties.
-
-### Time
-
-The amount of time estimated by the bounty master required to finish the task.
-
-### Profit
-
-Increases profitability ("business impact")
-So assuming we define the cost associated with the current state of maintenance of a product (e.g. burn rate $1000 a month allocated to current state of product) then we can define changing profit relative to the existing state of the burn.
-
-Small: unlikely to change profits (0-10%) - e.g. burn rate is now $900
-Medium: moderate savings (10-50%) - e.g. burn rate is now $500
-Large: big savings (50-100%) - e.g. burn rate is now $0
-And from an external perspective: the profit percentage can still increase according to the scale above if revenue is increased from an improvement/new feature.
-
-Original post https://github.com/ubiquity/ubiquity-dollar-development/discussions/184#discussion-4117253
-
-## Compensation
-
-### Cash (USDC)
-
-The pricing model is as follows:
+The bounty pricing chart is as follows:
 
 |     | A             | B     | C            | D             | E              | F              | G              |
 | --- | ------------- | ----- | ------------ | ------------- | -------------- | -------------- | -------------- |
@@ -88,7 +47,7 @@ The pricing model is as follows:
 
 Original post https://github.com/ubiquity/ubiquity-dollar-development/discussions/184#discussioncomment-2946364
 
-### Governance (UBQ Token)
+## Governance (UBQ Token)
 
 This is an additional incentive to get the bounties done promptly. If a bounty is completed within the defined "Time" associated with the bounty, a 1:1 USDC:UBQ bonus will be added to the bounty hunter's compensation. As the bounty hunter is late , then we taper off the UBQ reward (but still pay 100% of the cash compensation). The formula can be calculated linearly, by the day. For example, for a bounty labeled as "<1 Week" we expect a max of 7 days for it to be completed.
 
@@ -110,4 +69,35 @@ Bounty hunter takes 10 days; Gets 1000 USDC + 571 UBQ.
 0.5714285714 * 1000 UBQ = 571.4285714 UBQ (57% of the originally promised UBQ rewards, because they are late)
 ```
 
+# Definitions
+
+## Bounty Master
+
+A core Ubiquity team member with authority to set and distribute bounties.
+As of date the current bounty masters are:
+
+- [pavlovcik](https://github.com/pavlovcik)
+- [sergfeldman](https://github.com/sergfeldman)
+
+## Bounty Hunter
+
+A member from the community seeking to complete the bounties.
+
+## Time
+
+The amount of time estimated by the bounty master required to finish the task.
+
+## Profit
+
+Increases profitability ("business impact")
+So assuming we define the cost associated with the current state of maintenance of a product (e.g. burn rate $1000 a month allocated to current state of product) then we can define changing profit relative to the existing state of the burn.
+
+Small: unlikely to change profits (0-10%) - e.g. burn rate is now $900
+Medium: moderate savings (10-50%) - e.g. burn rate is now $500
+Large: big savings (50-100%) - e.g. burn rate is now $0
+And from an external perspective: the profit percentage can still increase according to the scale above if revenue is increased from an improvement/new feature.
+
+Original post https://github.com/ubiquity/ubiquity-dollar-development/discussions/184#discussion-4117253
+
 _See you space cowboy..._
+
