@@ -1,12 +1,12 @@
 # Welcome, Bounty Hunters!
 
-<img src="https://user-images.githubusercontent.com/4975670/179467773-76788f29-1050-4bf4-a44e-82add006f581.gif" style="float:right;margin:32px" height="256"/>
-
 Currently, we are prototyping our bounty system with a sole focus on our product needs. The group chat for our developer bounties is here https://t.me/+tQyUKVfv3nNlYTU5
+
+<img src="https://user-images.githubusercontent.com/4975670/179467773-76788f29-1050-4bf4-a44e-82add006f581.gif" height="256"/>
 
 # Rules
 
-0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar-development/issues/assigned/ubiquity-bounties
+0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties
 1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin. When a bounty is approved, the Bounty Master writes a comment in a GitHub issue that it's assigned to a specific developer. This is so we don't have multiple bounty hunters working on the same issue.
 2. Fork the repository, open up a pull request, and associate it with the issue of the bounty. Frequently commit to your pull request to keep the organization up-to-date on your progress, and to ensure that all builds/tests pass.
 3. Keep detailed questions in the discussion under the issue. For higher frequency communications needs, please use the Telegram group to communicate with the Bounty Masters.
@@ -33,7 +33,7 @@ If we work well together, we will invite you to receive a salary (part or full t
 
 # Compensation
 
-## Cash (USDC)
+## USDC
 
 The bounty pricing chart is as follows:
 
@@ -47,21 +47,13 @@ The bounty pricing chart is as follows:
 
 Original post https://github.com/ubiquity/ubiquity-dollar-development/discussions/184#discussioncomment-2946364
 
-## Governance (UBQ Token)
+## Ubiquity (UBQ Token)
 
 This is an additional incentive to get the bounties done promptly. If a bounty is completed within the defined "Time" associated with the bounty, a 1:1 USDC:UBQ bonus will be added to the bounty hunter's compensation. As the bounty hunter is late , then we taper off the UBQ reward (but still pay 100% of the cash compensation). The formula can be calculated linearly, by the day. For example, for a bounty labeled as "<1 Week" we expect a max of 7 days for it to be completed.
 
-Scenario A:
-
-Bounty hunter takes 2 weeks; Gets 1000 USDC + 0 UBQ.
-
-B:
-
-Bounty hunter takes 1 week; Gets 1000 USDC + 1000 UBQ.
-
-C:
-
-Bounty hunter takes 10 days; Gets 1000 USDC + 571 UBQ.
+- Scenario A: Bounty hunter takes 2 weeks; Gets 1000 USDC + 0 UBQ.
+- B: Bounty hunter takes 1 week; Gets 1000 USDC + 1000 UBQ.
+- C: Bounty hunter takes 10 days; Gets 1000 USDC + 571 UBQ.
 
 ```
 7 days / 10 days = 1.4285714286 (the hunter used 143% of the allotted time, aka they are late)
