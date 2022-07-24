@@ -1,6 +1,4 @@
-# Definitions
-
-## Bounty Master
+# Bounty Master
 
 A core Ubiquity team member with authority to set and distribute bounties.
 As of date the current bounty masters are:
@@ -8,15 +6,15 @@ As of date the current bounty masters are:
 - [pavlovcik](https://github.com/pavlovcik)
 - [sergfeldman](https://github.com/sergfeldman)
 
-## Bounty Hunter
+# Bounty Hunter
 
 A member from the community seeking to complete the bounties.
 
-## Time
+# Time
 
 The amount of time estimated by the bounty master required to finish the task.
 
-## Profit
+# Profit
 
 Increases profitability ("business impact")
 So assuming we define the cost associated with the current state of maintenance of a product (e.g. burn rate $1000 a month allocated to current state of product) then we can define changing profit relative to the existing state of the burn.
