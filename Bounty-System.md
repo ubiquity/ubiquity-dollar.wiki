@@ -19,6 +19,8 @@ Currently, we are prototyping our bounty system with a sole focus on our product
 6. The Bounty Master will close the issue if your solution is satisfactory.
 7. Post your USDC/UBQ Ethereum wallet address in the issue to receive your USDC + UBQ bounty!
 
+<img width="936" alt="image" src="https://user-images.githubusercontent.com/4975670/180647124-5740b4f8-0c2d-44c6-8692-76d1143634d5.png">
+
 ## Tips on Pull Requests
 
 - Create PR for each bounty separately
