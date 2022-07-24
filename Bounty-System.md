@@ -23,9 +23,8 @@ Currently, we are prototyping our bounty system with a sole focus on our product
 
 ## Tips on Pull Requests
 
-- Create PR for each bounty separately
-- Keep in mind that PR reviews take place at least 2 times a week
-- TBD
+- Create unique pull requests per bounty.
+- The core team tries to review pull requests at least two times a week.
 
 # Hiring
 
