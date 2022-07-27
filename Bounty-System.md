@@ -13,7 +13,7 @@ https://t.me/UbiquityDevPool
 
 0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties.
 _Free bounties are those that have 1 assignee - ubiquity-bounties._
-1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin. When a bounty is approved, the Bounty Master writes a comment in a GitHub issue that it's assigned to a specific developer. This is so we don't have multiple bounty hunters working on the same issue.
+1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin. When a bounty is approved, the Bounty Master _assigns the GitHub issue to a specific developer and writes a comment in this issue that it's assigned to him_. This is so we don't have multiple bounty hunters working on the same issue.
 2. Fork the repository, open up a pull request, and associate it with the issue of the bounty. Frequently commit to your pull request to keep the organization up-to-date on your progress, and to ensure that all builds/tests pass.
 3. Keep detailed questions in the discussion under the issue. For higher frequency communications needs, please use the Telegram group to communicate with the Bounty Masters.
 4. Complete the bounty within the allotted time (it is expected that your first bounty will take extra time because you may need to become familiar with the codebase)
