@@ -17,7 +17,7 @@ _Free bounties are those that have 1 assignee - ubiquity-bounties._
 2. Fork the repository, open up a pull request, and associate it with the issue of the bounty. Frequently commit to your pull request to keep the organization up-to-date on your progress, and to ensure that all builds/tests pass.
 3. Keep detailed questions in the discussion under the issue. For higher frequency communications needs, please use the Telegram group to communicate with the Bounty Masters.
 4. Complete the bounty within the allotted time (it is expected that your first bounty will take extra time because you may need to become familiar with the codebase).
-The bounty assignment expires when the development takes 2 times more that the allotted time. Then the bounty can be offered to another developer.
+_The bounty assignment expires when the development takes 2 times more that the allotted time. Then the bounty can be offered to another developer._
 5. Notify the Bounty Master when the final commit has been made. Our CI/CD makes the review process fast!
 6. The Bounty Master will close the issue if your solution is satisfactory.
 7. Post your USDC/UBQ Ethereum wallet address in the issue to receive your USDC + UBQ bounty!
