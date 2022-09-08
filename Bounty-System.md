@@ -24,6 +24,19 @@ The bounty assignment expires when the development takes 2 times more that the a
 
 <img width="936" alt="image" src="https://user-images.githubusercontent.com/4975670/180647124-5740b4f8-0c2d-44c6-8692-76d1143634d5.png">
 
+# The option for the proactive bounty hunters:
+Before starting
+The bounty hunter should review all already defined bounties that have price and timing.
+If he did not take any bounty, he can proceed with the following steps.
+
+# Steps
+
+The Ubiquity core team defines bounty price and timing for GitHub issues but it takes time to cover all.
+There are some open GitHub issues that don't have price and timing although they can be done by a bounty hunter.
+If the description of an open GitHub issue is understandable for a bounty hunter and he wants to solve it, he puts a comment on this issue.
+In the comment, the bounty hunter proposes a price in USDC and timing for solving this issue.
+The Ubiquity core team replies in a comment on this issue with approval, negotiation, or not approval to perform this bounty.
+
 ## Tips on Pull Requests
 
 - Create unique pull requests per bounty.
@@ -34,7 +47,7 @@ The bounty assignment expires when the development takes 2 times more that the a
 1. Participate in the weekly brainstorming sessions on our Telegram chat. This will demonstrate your ability to communicate ideas clearly.
 2. Do a paid bounty. This will demonstrate your technical capabilities.
 
-If we work well together, we will invite you to receive a salary (part or full time) in the meantime, enjoy solving bounties! Generally we select for:
+If we work well together, we will invite you to receive a salary (part or full time) in the meantime, enjoy solving bounties! Generally, we select:
 - High technical skills.
 - Real enthusiasm and idea generation in the areas of Ubiquity.
 - Clear and interesting communication in meetings.
