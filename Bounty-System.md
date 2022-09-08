@@ -30,9 +30,11 @@ If he did not take any bounty, he can proceed with the following steps.
 
 ## Steps
 
-1. The Ubiquity core team defines bounty price and timing for GitHub issues but it takes time to cover all. There are some open GitHub issues that don't have price and timing although they can be done by a bounty hunter.
+1. The Ubiquity core team defines bounty price and timing for GitHub issues but it takes time to cover all of them. 
+There are some open GitHub issues that don't have price and timing although they can be done by a bounty hunter 
 https://github.com/ubiquity/ubiquity-dollar/issues 
-2. If the description of an open GitHub issue is understandable for a bounty hunter and he wants to solve it, he puts a comment on this issue. In the comment, the bounty hunter proposes a price in USDC and timing for solving this issue.
+2. If the description of an open GitHub issue is understandable for a bounty hunter and he wants to solve it, he puts a comment on this issue. 
+In the comment, the bounty hunter proposes a price in USDC and timing for solving this issue.
 3. The Ubiquity core team replies in a comment on this issue with approval, negotiation, or not approval to perform this bounty.
 
 # Tips on Pull Requests
