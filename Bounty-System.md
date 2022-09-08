@@ -29,7 +29,7 @@ Before starting
 The bounty hunter should review all already defined bounties that have price and timing.
 If he did not take any bounty, he can proceed with the following steps.
 
-# Steps
+## Steps
 
 The Ubiquity core team defines bounty price and timing for GitHub issues but it takes time to cover all.
 There are some open GitHub issues that don't have price and timing although they can be done by a bounty hunter.
@@ -37,7 +37,7 @@ If the description of an open GitHub issue is understandable for a bounty hunter
 In the comment, the bounty hunter proposes a price in USDC and timing for solving this issue.
 The Ubiquity core team replies in a comment on this issue with approval, negotiation, or not approval to perform this bounty.
 
-## Tips on Pull Requests
+# Tips on Pull Requests
 
 - Create unique pull requests per bounty.
 - The core team tries to review pull requests at least two times a week.
