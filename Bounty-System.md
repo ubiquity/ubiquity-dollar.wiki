@@ -11,6 +11,8 @@ https://t.me/UbiquityDevPool
 
 # Rules
 
+One developer should solve one bounty at a time to minimize blocking other developers to move things forward.
+
 0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties.
 Free bounties are those that have 1 assignee - ubiquity-bounties.
 1. Request to handle a bounty by posting on its GitHub issue. Once approved by a Bounty Master, you are authorized to begin. When a bounty is approved, the Bounty Master assigns the GitHub issue to a specific developer and writes a comment in this issue that it's assigned to him. This is so we don't have multiple bounty hunters working on the same issue.
