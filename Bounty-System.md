@@ -11,7 +11,9 @@ https://t.me/UbiquityDevPool
 
 # Rules
 
-One developer should solve one bounty at a time to minimize blocking other developers to move things forward.
+One developer should solve one bounty at a time to minimize blocking other developers to effectively move forward.
+A developer should bid for 1 bounty that he wants to solve first.
+If for some reason this bounty is not available, then bid for 1 bounty from the rest.
 
 0. Go to our issues page and see which are assigned to Ubiquity Bounties https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties.
 Free bounties are those that have 1 assignee - ubiquity-bounties.
