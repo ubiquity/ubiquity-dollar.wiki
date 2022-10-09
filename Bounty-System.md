@@ -10,7 +10,7 @@ The group chat for our developer bounties is below:
 - [Bounty Compensation](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Compensation)
 - [Bounty Rules](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Rules)
 
-## Steps
+# Steps
 
 1. The Ubiquity core team defines bounty price and timing for GitHub issues but it takes time to cover all of them. 
 There are some open GitHub issues that don't have price and timing although they can be done by a bounty hunter 
