@@ -1,8 +1,11 @@
 # Welcome Bounty Hunters!
 
-We only offer coding bounties. Check back in 2023 for more variety! 
+1. Select work by commenting on ONE issue of interest at a time (spam comments will be penalized) 
 
-The group chat for our developer bounties is below: 
+>>> https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties <<<
+
+2. For general discussion, please join the DevPool chat. 
+3. Do not ask for work in the group chat, instead comment on the issues directly. 
 
 [<img src="https://user-images.githubusercontent.com/4975670/194760329-a1922cdf-8962-498e-94c0-b1fad05c272f.png" height="323" width="385" />](https://t.me/UbiquityDevPool)<img src="https://user-images.githubusercontent.com/4975670/194759436-00cfc7f0-aa7a-4b5e-9154-39fc5fc8cf84.jpg" height="323" />
 
