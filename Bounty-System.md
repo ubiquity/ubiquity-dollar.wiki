@@ -1,6 +1,6 @@
 # Welcome, Bounty Hunters!
 
-As of 2022 we only have a bounty system for developers. Check back in 2023 for more! 
+We only offer developer bounties. Check back in 2023 for more types! 
 
 The group chat for our developer bounties is below: 
 
