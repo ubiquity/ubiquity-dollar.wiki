@@ -1,9 +1,9 @@
 # Welcome, Bounty Hunters!
+Currently, we are prototyping our bounty system with a sole focus on our product needs. 
 
-Currently, we are prototyping our bounty system with a sole focus on our product needs. The group chat for our developer bounties is here 
-https://t.me/UbiquityDevPool
+The group chat for our developer bounties is below: 
 
-<img src="https://user-images.githubusercontent.com/4975670/179467773-76788f29-1050-4bf4-a44e-82add006f581.gif" height="256"/>
+[<img src="https://user-images.githubusercontent.com/4975670/194760329-a1922cdf-8962-498e-94c0-b1fad05c272f.png" height="323" width="385" />](https://t.me/UbiquityDevPool)<img src="https://user-images.githubusercontent.com/4975670/194759436-00cfc7f0-aa7a-4b5e-9154-39fc5fc8cf84.jpg" height="323" />
 
 # Resources
 - [Bounty Definitions](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Definitions)
