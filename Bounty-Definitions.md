@@ -1,20 +1,18 @@
-# Bounty Master
+## <img src="https://user-images.githubusercontent.com/4975670/194763815-025fec46-ca43-4269-b4ef-3f236244ad82.png" height="30" valign="middle" /> Bounty Master
+###### [@ubiquity/bounty-masters](https://github.com/orgs/ubiquity/teams/bounty-masters)
 
 A core Ubiquity team member with authority to set and distribute bounties.
-As of date the current bounty masters are:
 
-- [pavlovcik](https://github.com/pavlovcik)
-- [sergfeldman](https://github.com/sergfeldman)
 
-# Bounty Hunter
+## <img src="https://user-images.githubusercontent.com/4975670/194764290-d68b865b-a646-4426-b357-33437d40f34f.png" height="30" valign="middle" /> Bounty Hunter
 
 A member from the community seeking to complete the bounties.
 
-# Time
+## 🕑 Time
 
 The amount of time estimated by the bounty master required to finish the task.
 
-# Profit
+## 🪙 Profit
 
 Increases profitability ("business impact")
 So assuming we define the cost associated with the current state of maintenance of a product (e.g. burn rate $1000 a month allocated to current state of product) then we can define changing profit relative to the existing state of the burn.
