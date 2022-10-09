@@ -9,6 +9,7 @@ The group chat for our developer bounties is below:
 - [Bounty Definitions](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Definitions)
 - [Bounty Compensation](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Compensation)
 - [Bounty Rules](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Rules)
+- [Bounty Tips](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Tips)
 
 # Steps
 
@@ -18,21 +19,6 @@ https://github.com/ubiquity/ubiquity-dollar/issues
 2. If the description of an open GitHub issue is understandable for a bounty hunter and he wants to solve it, he puts a comment on this issue. 
 In the comment, the bounty hunter proposes a price in USDC and timing for solving this issue.
 3. The Ubiquity core team replies in a comment on this issue with approval, negotiation, or not approval to perform this bounty.
-
-# Tips on Pull Requests
-
-- Create unique pull requests per bounty.
-- The core team tries to review pull requests at least two times a week.
-
-# Tips on Hiring
-
-1. Participate in the weekly brainstorming sessions on our Telegram chat. This will demonstrate your ability to communicate ideas clearly.
-2. Do a paid bounty. This will demonstrate your technical capabilities.
-
-If we work well together, we will invite you to receive a salary (part or full time) in the meantime, enjoy solving bounties! Generally, we select:
-- High technical skills.
-- Real enthusiasm and idea generation in the areas of Ubiquity.
-- Clear and interesting communication in meetings.
 
 _See you space cowboy..._
 
