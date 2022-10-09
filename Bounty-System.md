@@ -1,6 +1,6 @@
-# Welcome, Bounty Hunters!
+# Welcome Bounty Hunters!
 
-We only offer developer bounties. Check back in 2023 for more types! 
+We only offer coding bounties. Check back in 2023 for more variety! 
 
 The group chat for our developer bounties is below: 
 
