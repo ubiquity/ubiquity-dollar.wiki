@@ -24,7 +24,7 @@ Follow the rules or else you get booted: <a href="https://github.com/ubiquity/ub
 ***
 
 
-[<img src="https://user-images.githubusercontent.com/4975670/194760329-a1922cdf-8962-498e-94c0-b1fad05c272f.png" height="323" valign="middle" />](https://t.me/UbiquityDevPool)<img src="https://user-images.githubusercontent.com/4975670/194759436-00cfc7f0-aa7a-4b5e-9154-39fc5fc8cf84.jpg" height="323" valign="middle" />
+[<img src="https://user-images.githubusercontent.com/4975670/194760329-a1922cdf-8962-498e-94c0-b1fad05c272f.png" height="323" valign="middle" style="object-fit: contain;" />](https://t.me/UbiquityDevPool)<img src="https://user-images.githubusercontent.com/4975670/194759436-00cfc7f0-aa7a-4b5e-9154-39fc5fc8cf84.jpg" height="323" valign="middle" style="object-fit: contain;" />
 
 
 _See you space cowboy..._
