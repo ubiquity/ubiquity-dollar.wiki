@@ -1,16 +1,21 @@
 ## <img src="https://user-images.githubusercontent.com/4975670/194763815-025fec46-ca43-4269-b4ef-3f236244ad82.png" height="30" valign="middle" /> Bounty Master
-###### [@ubiquity/bounty-masters](https://github.com/orgs/ubiquity/teams/bounty-masters)
-
 A core Ubiquity team member with authority to set and distribute bounties.
 
+###### [@ubiquity/bounty-masters](https://github.com/orgs/ubiquity/teams/bounty-masters)
+
+<img height="192" src="https://user-images.githubusercontent.com/4975670/195524453-38698dd0-f485-40b3-838c-09fcd3756171.png">
 
 ## <img src="https://user-images.githubusercontent.com/4975670/194764290-d68b865b-a646-4426-b357-33437d40f34f.png" height="30" valign="middle" /> Bounty Hunter
 
 A member from the community seeking to complete the bounties.
 
+<img src="https://user-images.githubusercontent.com/4975670/195524805-fb5d7067-b4f0-440c-ad21-89876dc2b8b2.jpg" height="192" />
+
 ## 🕑 Time
 
 The amount of time estimated by the bounty master required to finish the task.
+
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/4975670/195524989-34cf5a1b-5085-4645-aebb-2624c1b24781.png">
 
 ## 🪙 Profit
 
