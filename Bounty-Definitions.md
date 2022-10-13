@@ -7,7 +7,7 @@ A core Ubiquity team member with authority to set and distribute bounties.
 
 ## <img src="https://user-images.githubusercontent.com/4975670/194764290-d68b865b-a646-4426-b357-33437d40f34f.png" height="30" valign="middle" /> Bounty Hunter
 
-A member from the community seeking to complete the bounties.
+You.
 
 <img src="https://user-images.githubusercontent.com/4975670/195524805-fb5d7067-b4f0-440c-ad21-89876dc2b8b2.jpg" height="192" />
 
