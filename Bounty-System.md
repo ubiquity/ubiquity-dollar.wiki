@@ -10,7 +10,7 @@
 
 ***
 
-Follow the rules or else you get booted: <a href="https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties">View Open Bounties Here</a>
+Follow the rules or else you get booted: <a href="https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties">&gt; &gt; &gt; View Open Bounties Here &lt; &lt; &lt; </a>
 
 ***
 
