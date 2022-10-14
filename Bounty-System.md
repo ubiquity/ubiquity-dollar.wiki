@@ -5,12 +5,13 @@
    1. **"One Bounty, one Hunter"** at a time (you can't have two at the same time)
    1. Bounty with no price? Name your price and we'll approve or counter offer. 
 1. For general discussion, please join the [DevPool chat](https://t.me/UbiquityDevPool). 
-1. Bounty Masters reserve the right to ignore questions related to rules and process in the DevPool chat (read the resources below for more details)
+1. Bounty Masters reserve the right to ignore questions related to rules and process in the DevPool chat 
+1. Read the resources below for more details.
 
 
 ***
 
-Follow the rules or else you get booted: <a href="https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties">&gt; &gt; &gt; View Open Bounties Here &lt; &lt; &lt; </a>
+Follow the rules or else you will get booted: <a href="https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties">&gt; &gt; &gt; View Open Bounties Here &lt; &lt; &lt; </a>
 
 ***
 
