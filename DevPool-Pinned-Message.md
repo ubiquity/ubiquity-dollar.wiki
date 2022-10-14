@@ -2,7 +2,7 @@
 
 All your questions to get started [are here](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System).
 
-The Bounty Program is a paid technical interview. Based on your performance, you will be offered a salaried position as a core developer. 
+The Bounty Program is a paid technical interview. Based on your performance, you can be [offered a salaried position](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Tips#getting-hired-salary) as a core developer. 
 
 ✅ The Ubiquity DevPool chat exists for general engineering discussion. 
 
