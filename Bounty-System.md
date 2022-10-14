@@ -1,6 +1,6 @@
 # Attention Bounty Hunters
 
-1. **Do not** ask for work in the group chat, instead **comment on the issues directly**. 
+1. **Do not** ask for work in the group chat, instead **comment on the [issues directly](https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties)**. 
 1. Select work by commenting on **ONE issue of interest** at a time (spam comments will be penalized) 
    1. **"One Bounty, one Hunter"** at a time (you can't have two at the same time)
    1. Bounty with no price? Name your price and we'll approve or counter offer. 
