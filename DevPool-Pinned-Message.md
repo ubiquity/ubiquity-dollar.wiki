@@ -1,4 +1,4 @@
-Must read
+Please note the last edited time. We're actively making big changes!
 1. The [Ubiquity Bounty System](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System) overview
 
 Our hiring process is entirely based on your performance as a bounty hunter.
