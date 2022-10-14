@@ -1,8 +1,15 @@
-✅ The DevPool chat is designed for general engineering discussion. 
+# <img src="https://user-images.githubusercontent.com/4975670/194764290-d68b865b-a646-4426-b357-33437d40f34f.png" height="30" valign="middle" /> Welcome to the Ubiquity DevPool
+
+All your questions to get started [are here](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System).
+
+✅ The Ubiquity DevPool chat exists for general engineering discussion. 
+
+✅ We aspire to create a high quality R&D discussion environment similar to [LobsterDAO Chat](https://t.me/lobsters_chat).
+
 ✅ Some discussion will be around specific bounties. Other bounty hunters are usually happy to offer an opinion. 
 
 ❌ It is banned to ask questions about the Bounty System in the DevPool chat. 
-All your questions to get started are here: [Ubiquity Bounty System](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System) overview
+
 
 Our hiring process is entirely based on your performance as a bounty hunter.
 If you want to be a part of the team then please show your skills solving bounties.
@@ -10,18 +17,22 @@ If you want to be a part of the team then please show your skills solving bounti
 2. The [communication policy (draft)](https://docs.google.com/document/d/1BBuT5EkZSrwSDqKvOH2B_q0Q2oeU_-naqMI0mNQVtnM/edit?usp=drivesdk)
 
 
-The guide to run the project
+# How to run the code
 
-- You can always refer to the CI/CD scripts that install, build and run the project.
-https://github.com/ubiquity/ubiquity-dollar/blob/development/.github/workflows/install-and-build-pr.yml
+This is a temporary section because we will include the steps, once finalized, in the README.md but we're actively converting the entire project from Hardhat to Foundry now.
 
-1. yarn
-2  yarn build:all -- To do this, you need to install foundry on your os. Here is a install guide. https://book.getfoundry.sh/getting-started/installation
-yarn build:all includes yarn workspace @ubiquity/dapp build as well. Please go through the package.json in the root directory
-3. yarn workspace @ubiquity/dapp start
+## Install Foundry
+https://book.getfoundry.sh/getting-started/installation
 
-- We will update readme document how to build/run the app. 
-The quick reference is GitHub ci/cd workflow file
+
+```sh
+yarn
+yarn build:all # To do this, you need to install Foundry first. 
+yarn workspace @ubiquity/dapp start
+```
+
+- If you ever come across an issue with the build, please refer to the latest passing build in the CI/CD scripts that install, build and run the project.
+
 https://github.com/ubiquity/ubiquity-dollar/blob/development/.github/workflows/install-and-build-pr.yml
 
 <img src="https://user-images.githubusercontent.com/4975670/195524805-fb5d7067-b4f0-440c-ad21-89876dc2b8b2.jpg" /> 
