@@ -12,14 +12,14 @@ The Bounty Program is a paid technical interview. Based on your performance, you
 
 ❌ It is banned to ask questions about the Bounty System in the DevPool chat. The [communication policy (draft)](https://docs.google.com/document/d/1BBuT5EkZSrwSDqKvOH2B_q0Q2oeU_-naqMI0mNQVtnM/edit?usp=drivesdk)
 
-# How to run the Ubiquity Dollar code
+## How to run the Ubiquity Dollar code
 
 This is a temporary section because we will include the steps, once finalized, in the README.md but we're actively converting the entire project from Hardhat to Foundry now.
 
-## 1. Install Foundry
+### 1. Install Foundry
 https://book.getfoundry.sh/getting-started/installation
 
-## 2. Yarn Workspaces
+### 2. Yarn Workspaces
 
 ```sh
 yarn
