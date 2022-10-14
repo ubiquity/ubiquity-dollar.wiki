@@ -16,14 +16,14 @@ If you want to be a part of the team then please show your skills solving bounti
 
 2. The [communication policy (draft)](https://docs.google.com/document/d/1BBuT5EkZSrwSDqKvOH2B_q0Q2oeU_-naqMI0mNQVtnM/edit?usp=drivesdk)
 
-
-# How to run the code
+# How to run the Ubiquity Dollar code
 
 This is a temporary section because we will include the steps, once finalized, in the README.md but we're actively converting the entire project from Hardhat to Foundry now.
 
-## Install Foundry
+## 1. Install Foundry
 https://book.getfoundry.sh/getting-started/installation
 
+## 2. Yarn Workspaces
 
 ```sh
 yarn
@@ -31,8 +31,6 @@ yarn build:all # To do this, you need to install Foundry first.
 yarn workspace @ubiquity/dapp start
 ```
 
-- If you ever come across an issue with the build, please refer to the latest passing build in the CI/CD scripts that install, build and run the project.
-
-https://github.com/ubiquity/ubiquity-dollar/blob/development/.github/workflows/install-and-build-pr.yml
+If you ever come across an issue with the build, please refer to the latest passing build in the [CI/CD scripts that install, build and run the project](https://github.com/ubiquity/ubiquity-dollar/blob/development/.github/workflows/install-and-build-pr.yml).
 
 <img src="https://user-images.githubusercontent.com/4975670/195524805-fb5d7067-b4f0-440c-ad21-89876dc2b8b2.jpg" /> 
