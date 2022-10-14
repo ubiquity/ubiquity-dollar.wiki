@@ -1,5 +1,8 @@
-Please note the last edited time. We're actively making big changes!
-1. The [Ubiquity Bounty System](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System) overview
+✅ The DevPool chat is designed for general engineering discussion. 
+✅ Some discussion will be around specific bounties. Other bounty hunters are usually happy to offer an opinion. 
+
+❌ It is banned to ask questions about the Bounty System in the DevPool chat. 
+All your questions to get started are here: [Ubiquity Bounty System](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System) overview
 
 Our hiring process is entirely based on your performance as a bounty hunter.
 If you want to be a part of the team then please show your skills solving bounties.
@@ -20,3 +23,5 @@ yarn build:all includes yarn workspace @ubiquity/dapp build as well. Please g
 - We will update readme document how to build/run the app. 
 The quick reference is GitHub ci/cd workflow file
 https://github.com/ubiquity/ubiquity-dollar/blob/development/.github/workflows/install-and-build-pr.yml
+
+<img src="https://user-images.githubusercontent.com/4975670/195524805-fb5d7067-b4f0-440c-ad21-89876dc2b8b2.jpg" /> 
