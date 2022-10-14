@@ -8,7 +8,7 @@ The Bounty Program is a paid technical interview. Based on your performance, you
 
 ✅ We aspire to create a high quality R&D discussion environment similar to [LobsterDAO Chat](https://t.me/lobsters_chat).
 
-✅ Some discussion will be around specific bounties. Other bounty hunters are usually happy to offer an opinion. 
+✅ Some discussion will be around specific bounties. Other bounty hunters are generally happy to offer an opinion. 
 
 ❌ It is banned to ask questions about the Bounty System in the DevPool chat. The [communication policy (draft)](https://docs.google.com/document/d/1BBuT5EkZSrwSDqKvOH2B_q0Q2oeU_-naqMI0mNQVtnM/edit?usp=drivesdk)
 
