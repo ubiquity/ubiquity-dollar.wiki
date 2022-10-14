@@ -2,19 +2,15 @@
 
 All your questions to get started [are here](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System).
 
+The Bounty Program is a paid technical interview. Based on our working experience together, you will be offered a salaried position as a core developer. 
+
 ✅ The Ubiquity DevPool chat exists for general engineering discussion. 
 
 ✅ We aspire to create a high quality R&D discussion environment similar to [LobsterDAO Chat](https://t.me/lobsters_chat).
 
 ✅ Some discussion will be around specific bounties. Other bounty hunters are usually happy to offer an opinion. 
 
-❌ It is banned to ask questions about the Bounty System in the DevPool chat. 
-
-
-Our hiring process is entirely based on your performance as a bounty hunter.
-If you want to be a part of the team then please show your skills solving bounties.
-
-2. The [communication policy (draft)](https://docs.google.com/document/d/1BBuT5EkZSrwSDqKvOH2B_q0Q2oeU_-naqMI0mNQVtnM/edit?usp=drivesdk)
+❌ It is banned to ask questions about the Bounty System in the DevPool chat. The [communication policy (draft)](https://docs.google.com/document/d/1BBuT5EkZSrwSDqKvOH2B_q0Q2oeU_-naqMI0mNQVtnM/edit?usp=drivesdk)
 
 # How to run the Ubiquity Dollar code
 
