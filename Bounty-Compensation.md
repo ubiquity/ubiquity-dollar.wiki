@@ -20,7 +20,7 @@ This is an additional incentive to get the bounties done promptly. If a bounty i
 - C: Bounty hunter takes 10 days; Gets 1000 USDC + 571 UBQ.
 
 ```
-7 days / 10 days = 1.4285714286 (the hunter used 143% of the allotted time, aka they are late)
+10 days / 7 days = 1.4285714286 (the hunter used 143% of the allotted time, aka they are late)
 2.0 - 1.4285714286 = 0.5714285714 (57% remaining until 200% time, aka 0 UBQ rewards)
 0.5714285714 * 1000 UBQ = 571.4285714 UBQ (57% of the originally promised UBQ rewards, because they are late)
 ```
