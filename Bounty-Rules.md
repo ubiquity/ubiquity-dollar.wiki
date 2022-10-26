@@ -28,8 +28,8 @@
 # 5. Conversation
 
 - Keep detailed questions in the discussion under the issue. 
-- For higher frequency communications needs, please feel free to use the [DevPool](https://t.me/+ZopZPQQhN_ljNDgx) 
-- Direct messages to the Bounty Masters will be ignored for scaling reasons. 
+- For higher frequency communications needs, use the [DevPool](https://t.me/+ZopZPQQhN_ljNDgx) 
+- Private messages to the Bounty Masters will be ignored.
 
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/4975670/197927233-00e0f3fa-bbd6-4d73-ac17-cf6577264d32.png" />
 
