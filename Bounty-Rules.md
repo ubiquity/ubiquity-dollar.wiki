@@ -4,7 +4,7 @@
 
 # 2. Bid
 
-- Request to handle a bounty by posting on its GitHub issue. 
+- Request to handle a bounty on the GitHub issue. 
 
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/4975670/197926895-b5901acc-38aa-43a1-ab83-44763e0beb0b.png" />
 
