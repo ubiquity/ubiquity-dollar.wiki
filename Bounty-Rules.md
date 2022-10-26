@@ -1,6 +1,6 @@
 # 1. Look
 
-- Go to our issues page and see which are [assigned to Ubiquity Bounties](https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties).
+- Go to our GitHub Issues page and see which are [assigned to Ubiquity Bounties](https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties).
 
 # 2. Bid
 
