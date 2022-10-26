@@ -17,10 +17,9 @@
 
 # 4. Fork 
 
-- Fork the repository, open up a pull request, and associate it with the issue of the bounty. 
-
 <img width="375" alt="image" src="https://user-images.githubusercontent.com/4975670/197927102-163cc7be-5c09-4f15-8bfb-589da517a60f.png" />
 
+- Fork the repository, open up a pull request, and associate it with the issue of the bounty. 
 - Frequently commit to your pull request to keep the organization up-to-date on your progress, and to ensure that all builds/tests pass.
 
 <img width="865" alt="image" src="https://user-images.githubusercontent.com/4975670/197930123-a8d0ca67-2d50-4fcd-b8f3-a930d7883ce9.png">
@@ -28,7 +27,7 @@
 # 5. Conversation
 
 - Keep detailed questions in the discussion under the issue. 
-- For higher frequency communications needs, use the [DevPool](https://t.me/+ZopZPQQhN_ljNDgx) 
+- For higher frequency communications needs, use the [DevPool chat](https://t.me/+ZopZPQQhN_ljNDgx).
 - Private messages to the Bounty Masters will be ignored.
 
 <img width="720" alt="image" src="https://user-images.githubusercontent.com/4975670/197927233-00e0f3fa-bbd6-4d73-ac17-cf6577264d32.png" />
