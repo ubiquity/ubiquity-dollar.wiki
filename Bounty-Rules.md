@@ -1,6 +1,6 @@
 # 1. Look
 
-- Go to our GitHub Issues page and see which are [assigned to Ubiquity Bounties](https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties).
+- Go to our GitHub Issues page and see which tasks are [assigned to Ubiquity Bounties](https://github.com/ubiquity/ubiquity-dollar/issues/assigned/ubiquity-bounties).
 
 # 2. Bid
 
@@ -20,7 +20,7 @@
 <img width="375" alt="image" src="https://user-images.githubusercontent.com/4975670/197927102-163cc7be-5c09-4f15-8bfb-589da517a60f.png" />
 
 - Fork the repository, open up a pull request, and associate it with the issue of the bounty. 
-- Frequently commit to your pull request to keep the organization up-to-date on your progress, and to ensure that all builds/tests pass.
+- Frequently commit to your pull request to keep the organization up-to-date on your progress and to ensure that all builds/tests pass.
 
 <img width="865" alt="image" src="https://user-images.githubusercontent.com/4975670/197930123-a8d0ca67-2d50-4fcd-b8f3-a930d7883ce9.png">
 
