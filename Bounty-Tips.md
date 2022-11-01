@@ -1,7 +1,9 @@
 # Pull Requests
 
 - Create unique pull requests per bounty.
-- The core team tries to review pull requests at least two times a week.
+- The default Pull Request review period is 1 week. 
+Some PRs can be reviewed faster, others a little longer.
+
 
 # Getting Hired (Salary)
 
