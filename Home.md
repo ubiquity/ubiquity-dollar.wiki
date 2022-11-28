@@ -2,7 +2,7 @@
 
 
 ### About Ubiquity DAO
-Ubiquity is a Decentralized Autonomous Organization (DAO) building financial primitives on the Ethereum blockchain leveraging our flagship product, the Ubiquity Dollar (uAD). The DAO is committed to becoming a cornerstone of the metaverse economy. 
+Ubiquity is a Decentralized Autonomous Organization (DAO) building products and services on Ethereum which leverage our flagship product, the Ubiquity Dollar (uAD). The DAO is committed to making the Ubiquity Dollar a cornerstone of the metaverse economy. 
 
 
 ### Our Mission
