@@ -15,15 +15,6 @@ Follow the rules or else you will get booted: <a href="https://github.com/ubiqui
 
 ***
 
-
-- [Bounty Definitions](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Definitions)
-- [Bounty Compensation](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Compensation)
-- [Bounty Rules](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Rules)
-- [Bounty Tips](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-Tips)
-
-
-***
-
 [<img src="https://user-images.githubusercontent.com/4975670/195612786-622ba634-ac1f-4a81-8328-eeb60931e266.jpg" width="238" height="238" />](https://t.me/UbiquityDevPool)
 <img src="https://user-images.githubusercontent.com/4975670/195612794-775346a9-990e-48e2-9870-a3bd3b49f837.jpg" width="238" height="238" />
 
