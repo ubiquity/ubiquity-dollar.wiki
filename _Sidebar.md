@@ -14,7 +14,6 @@
         * [Ubiquity Governance (UBQ)](https://github.com/ubiquity/ubiquity-dollar-development/wiki/09.-UBQ)
         * [Ubiquity Credit NFT (uCR-NFT)](https://github.com/ubiquity/ubiquity-dollar-development/wiki/10.-uCR-NFT)
         * [Ubiquity Credit (uCR)](https://github.com/ubiquity/ubiquity-dollar-development/wiki/11.-uCR)
-* [Bounty System](https://github.com/ubiquity/ubiquity-dollar/wiki/Bounty-System)
 * [Yield Aggregator](https://github.com/ubiquity/ubiquity-dollar-development/wiki/12.-Yield-Aggregator)
 * [Bonding](https://github.com/ubiquity/ubiquity-dollar-development/wiki/13.-Bonding)
 * [Lootbox](https://github.com/ubiquity/ubiquity-dollar-development/wiki/14.-Lootbox)
