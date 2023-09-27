@@ -27,3 +27,4 @@
 * [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-How-to-Start-Farming-UBQ)
 * [FAQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/21.-FAQ)
 * [Smart Contracts API](https://github.com/ubiquity/ubiquity-dollar/wiki/22.-Smart-Contract-API)
+* [Smart Contracts Architecture](https://github.com/ubiquity/ubiquity-dollar/wiki/23.-Smart-Contracts-Architecture)
