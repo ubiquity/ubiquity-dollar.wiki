@@ -22,10 +22,10 @@
 * [Governance Module](https://github.com/ubiquity/ubiquity-dollar-development/wiki/17.-Governance-Module)
 
 # Resources
-* [Smart Contracts (legacy)](https://github.com/ubiquity/ubiquity-dollar-development/wiki/18.-Smart-Contracts)
 * [Degen Docs](https://github.com/ubiquity/ubiquity-dollar-development/wiki/19.-Degen-Docs)
 * [How to Start Farming UBQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/20.-How-to-Start-Farming-UBQ)
 * [FAQ](https://github.com/ubiquity/ubiquity-dollar-development/wiki/21.-FAQ)
 * [Smart Contracts API](https://github.com/ubiquity/ubiquity-dollar/wiki/22.-Smart-Contract-API)
 * [Smart Contracts Architecture](https://github.com/ubiquity/ubiquity-dollar/wiki/23.-Smart-Contracts-Architecture)
 * [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar/wiki/24.-Smart-Contracts)
+* [Deprecated Deployments](https://github.com/ubiquity/ubiquity-dollar/wiki/25.-Deprecated-Smart-Contracts)
