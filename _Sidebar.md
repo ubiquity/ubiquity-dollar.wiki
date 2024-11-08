@@ -28,4 +28,4 @@
 * [Smart Contracts API](https://github.com/ubiquity/ubiquity-dollar/wiki/22.-Smart-Contract-API)
 * [Smart Contracts Architecture](https://github.com/ubiquity/ubiquity-dollar/wiki/23.-Smart-Contracts-Architecture)
 * [Smart Contracts](https://github.com/ubiquity/ubiquity-dollar/wiki/24.-Smart-Contracts)
-* [Deprecated Deployments](https://github.com/ubiquity/ubiquity-dollar/wiki/25.-Deprecated-Smart-Contracts)
+* [Deprecated Deployments](https://github.com/ubiquity/ubiquity-dollar/wiki/25.-Deprecated-Deployments)
